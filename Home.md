@@ -1,1 +1,1 @@
-Welcome to the Damn-Dog wiki!
+## [How To Add Images](https://github.com/AhoyLemon/Damn-Dog/wiki/How-To-Add-New-Images-To-Damn.Dog).
