@@ -1,4 +1,4 @@
-The rounds in damn.dog are identified by the `wikiHow` object inside of `js/partials/_photos.js`.
+The rounds in damn.dog are identified by the `wikiHow` object inside of `js/partials/_drawings.js`.
 
 Each entry is a separate round and for each entry, the `slug` identifies:
 
